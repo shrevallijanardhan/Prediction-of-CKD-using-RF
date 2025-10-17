@@ -22,6 +22,11 @@ except Exception as e:
     print("Please ensure the kidney.pkl file exists and is compatible with your scikit-learn version.")
     model = None
 
+import numpy as _np
+import sklearn as _sk
+print("NumPy version:", _np.__version__)
+print("scikit-learn version:", _sk.__version__)
+
 @app.route('/')
 def home():
     return render_template('index.html')
