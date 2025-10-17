@@ -52,7 +52,7 @@ def predict():
             float(data['sod']),
             float(data['pot']),
             float(data['hemo']),
-            int(data['pcv']),
+            float(data['pcv']),
             float(data['rc']),
             int(data['rbc']),
             int(data['pc']),
